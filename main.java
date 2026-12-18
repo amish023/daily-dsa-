@@ -1,10 +1,7 @@
-public class main {
+public class Main {
     public static void main(String[] args) {
-        System.out.println("my name is Amish");
-        System.out.println("my age is 22");
-        System.out.println("roll no is 62");
-        
-
+        System.out.println("Amyaa & paaju are cutucomboo");
 
     }
+
 }
